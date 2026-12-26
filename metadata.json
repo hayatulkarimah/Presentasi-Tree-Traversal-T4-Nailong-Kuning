@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi Tree Traversal T4 — Nailong Kuning",
+  "description": "Aplikasi web presentasi interaktif penyelesaian soal UAS 2026 Matematika Diskret (Kode T4), Teknik Informatika, Universitas YARSI oleh Kelompok Nailong Kuning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
